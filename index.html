@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Benjamín Isasmendi, estudiante de Ingeniería Civil Informática. Desarrollo web y herramientas con IA generativa para desarrolladores.">
+  <meta name="theme-color" content="#101629">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Benjamín Isasmendi · Portafolio de desarrollo">
+  <meta property="og:description" content="Portafolio de Benjamín Isasmendi, estudiante de Ingeniería Civil Informática. Desarrollo web y herramientas con IA generativa para desarrolladores.">
+  <meta property="og:url" content="https://bisasmendi.dev/">
+  <meta property="og:image" content="https://bisasmendi.dev/assets/terminal-1200.jpg">
+  <meta property="og:image:alt" content="Terminal retro naranja sobre un fondo azul oscuro">
+  <meta property="og:locale" content="es_CL">
+  <title>Benjamín Isasmendi · Portafolio de desarrollo</title>
+  <link rel="canonical" href="https://bisasmendi.dev/">
+  <link rel="alternate" hreflang="es" href="https://bisasmendi.dev/">
+  <link rel="alternate" hreflang="en" href="https://bisasmendi.dev/en">
+  <link rel="alternate" hreflang="x-default" href="https://bisasmendi.dev/">
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <script src="language-motion.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="inicio">
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#inicio" aria-label="bisasmendi.dev · Inicio">
+        <span class="brand-icon" aria-hidden="true">&gt;_</span>
+        <span>bisasmendi<span class="accent">.dev</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#proyectos" data-language-morph>Proyectos</a></li>
+          <li><a href="#sobre-mi" data-language-morph>Sobre mí</a></li>
+          <li><a class="nav-contact" href="#contacto" data-language-morph>Contacto</a></li>
+        </ul>
+      </nav>
+      <a class="language-switch" href="en.html" hreflang="en" aria-label="ES / EN, cambiar a inglés">
+        <span class="language-thumb" aria-hidden="true"></span>
+        <span class="language-options" aria-hidden="true"><span>ES</span><span>EN</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido" class="shell" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span aria-hidden="true">//</span> <span data-language-morph>Ingeniería informática</span></p>
+        <h1 id="hero-title">
+          <span class="hero-greeting" data-language-morph>Hola, soy</span>
+          <span class="hero-name">
+            <span class="hero-flag" aria-hidden="true"></span>
+            Benjamín<br>Isasmendi<span class="accent">.</span>
+          </span>
+        </h1>
+        <p class="hero-description" data-language-morph>Desarrollo software web y herramientas con IA generativa para desarrolladores.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos"><span data-language-morph>Ver proyectos</span></a>
+          <a class="button button-secondary" href="https://git.bisasmendi.dev">GitHub</a>
+        </div>
+      </div>
+
+      <div class="hero-art">
+        <img src="assets/terminal-1200.jpg"
+          srcset="assets/terminal-720.jpg 720w, assets/terminal-1200.jpg 1200w"
+          sizes="(max-width: 760px) calc(100vw - 2rem), (max-width: 1240px) 46vw, 555px"
+          alt="" width="1200" height="900" fetchpriority="high">
+      </div>
+    </section>
+
+    <section id="proyectos" class="section projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <h2 id="projects-title">Proyectos<span class="accent">.</span></h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card" aria-labelledby="project-tecnac">
+          <div class="project-visual tecnac-visual" aria-hidden="true">
+            <div class="tecnac-sheet">
+              <img src="assets/tecnac-logo.webp" alt="" width="608" height="605" loading="lazy" decoding="async">
+              <div class="catalog-preview"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-kind">Trabajo para cliente</p>
+            <h3 id="project-tecnac">TECNAC Chile</h3>
+            <p class="project-description">Desarrollé el sitio web de un proveedor chileno de componentes eléctricos e industriales. Los visitantes pueden explorar el catálogo por categoría y solicitar cotizaciones.</p>
+            <ul class="tags" aria-label="Tecnologías y ámbito">
+              <li>Sitio web</li>
+              <li>Catálogo</li>
+            </ul>
+            <ul class="project-links">
+              <li><a class="project-link project-link-primary" href="https://www.tecnac.cl/" aria-label="Visitar sitio · TECNAC Chile">Visitar sitio</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="project-synapse">
+          <div class="project-visual synapse-visual" aria-hidden="true">
+            <div class="race-track"><span></span><span></span></div>
+            <img class="synapse-mark" src="assets/synapse-icon.png" alt="" width="384" height="384" loading="lazy" decoding="async">
+          </div>
+          <div class="project-content">
+            <p class="project-kind">Simulación 3D</p>
+            <h3 id="project-synapse">Synapse Racing</h3>
+            <p class="project-description">Simulador de carreras en el navegador con multijugador en tiempo real. Los autos autónomos aprenden a conducir con NEAT, un algoritmo que evoluciona redes neuronales.</p>
+            <ul class="tags" aria-label="Tecnologías y ámbito">
+              <li>React</li>
+              <li>Three.js</li>
+              <li>NestJS</li>
+            </ul>
+            <ul class="project-links">
+              <li><a class="project-link project-link-primary" href="https://synapse.bisasmendi.dev/" aria-label="Probar simulador · Synapse Racing">Probar simulador</a></li>
+              <li><a class="project-link" href="https://github.com/synapse-racing" aria-label="Ver código · Synapse Racing">Ver código</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="project-vibekeep">
+          <div class="project-visual vibekeep-visual" aria-hidden="true">
+            <div class="memory-preview">
+              <div class="memory-entry"><span>&gt;_</span><i></i></div>
+              <div class="memory-connection"></div>
+              <div class="memory-entry"><span>&gt;_</span><i></i></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-kind">Herramienta de desarrollo</p>
+            <h3 id="project-vibekeep">VibeKeep</h3>
+            <p class="project-description">Creé una herramienta para dar memoria de proyecto a asistentes como Codex y Claude Code. Un servidor MCP local permite recuperar decisiones entre sesiones y compartirlas con el equipo.</p>
+            <ul class="tags" aria-label="Tecnologías y ámbito">
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>MCP</li>
+            </ul>
+            <ul class="project-links">
+              <li><a class="project-link project-link-primary" href="https://github.com/Mapacheee/vibekeep" aria-label="Ver código · VibeKeep">Ver código</a></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project-card" aria-labelledby="project-horizons">
+          <img class="project-visual horizons-visual" src="assets/extendedhorizons.jpg"
+            alt="Vista lejana de un bosque y un río en un servidor de Minecraft"
+            width="1080" height="557" loading="lazy" decoding="async">
+          <div class="project-content">
+            <p class="project-kind">Plugin de Minecraft</p>
+            <h3 id="project-horizons">ExtendedHorizons</h3>
+            <p class="project-description">Desarrollé un plugin para Paper y Folia que amplía la distancia de visión al enviar terreno ya generado más allá del alcance habitual del servidor.</p>
+            <p class="project-proof">Más de 5.000 descargas en Modrinth</p>
+            <ul class="tags" aria-label="Tecnologías y ámbito">
+              <li>Java</li>
+              <li>Paper</li>
+              <li>Folia</li>
+            </ul>
+            <ul class="project-links">
+              <li><a class="project-link project-link-primary" href="#caso-extendedhorizons" aria-label="Leer caso de estudio · ExtendedHorizons">Leer caso de estudio</a></li>
+              <li><a class="project-link" href="https://github.com/Mapacheee/ExtendedHorizons" aria-label="Ver código · ExtendedHorizons">Ver código</a></li>
+              <li><a class="project-link" href="https://modrinth.com/plugin/extendedhorizons" aria-label="Modrinth · ExtendedHorizons">Modrinth</a></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+
+      <article id="caso-extendedhorizons" class="case-study section" aria-labelledby="case-title" tabindex="-1">
+        <div class="case-intro">
+          <p class="project-kind">Caso de estudio · ExtendedHorizons&nbsp;v4</p>
+          <h3 id="case-title">Más terreno a la vista</h3>
+          <p>Quería ampliar la distancia de visión sin exigir que Paper cargara todo el terreno visible de la forma habitual. Envié instantáneas comprimidas de terreno ya generado y agrupé los envíos de Netty para reducir la sobrecarga del transporte.</p>
+          <p>En la prueba, el plugin aumentó la cobertura y redujo la duración de los ticks, a cambio de enviar más datos por la red.</p>
+          <a class="project-link" href="https://github.com/Mapacheee/ExtendedHorizons/blob/v4/docs/performance.md">Ver prueba completa</a>
+        </div>
+        <div class="case-results">
+          <table class="benchmark-table" aria-describedby="case-method">
+            <caption>Resultados con 50 clientes simulados</caption>
+            <thead>
+              <tr><th scope="col">Métrica</th><th scope="col">Paper solo</th><th scope="col">Con EH v4</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Cobertura final (%)</th><td>94,36–95,25</td><td>99,72–99,73</td></tr>
+              <tr><th scope="row">Tick p95 (ms)</th><td>61,9–83,6</td><td>15,8–22,0</td></tr>
+              <tr><th scope="row">Tráfico (MiB)</th><td>600–639</td><td>1.166–1.169</td></tr>
+            </tbody>
+          </table>
+          <p id="case-method">Dos ejecuciones por configuración, con Paper 26.3 y 35 s de vuelo sobre el mismo mundo pregenerado. Se compararon 32 chunks nativos con 4 nativos y visión ampliada a 32 mediante ExtendedHorizons, con consolidación de envíos. Los clientes y el servidor corrieron en el mismo equipo.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="sobre-mi" class="section about" aria-labelledby="about-title">
+      <h2 id="about-title">Sobre mí<span class="accent">.</span></h2>
+      <div class="about-content">
+        <p>Soy chileno y me enorgullece serlo. Estudio <a href="https://admision.uv.cl/carreras/ingenieria-civil-informatica">Ingeniería Civil Informática en la Universidad de Valparaíso</a>. Empecé a programar durante la pandemia, creando proyectos en Java para Minecraft. De ahí pasé al desarrollo web y luego amplié mi formación al desarrollo de software en general.</p>
+        <p>Sigo aprendiendo al crear proyectos y herramientas de código abierto, y quiero participar más en la comunidad. Actualmente tomo cursos de AWS para profundizar en arquitectura en la nube.</p>
+        <p>Integro herramientas de IA generativa en mi flujo de desarrollo para adaptarme a proyectos con tecnologías y requisitos distintos. Valoro la precisión. Defino qué quiero mejorar, mido el resultado y uso esos datos para tomar decisiones responsables.</p>
+        <h3 id="stack-title">Stack principal</h3>
+        <ul class="tags about-stack" role="list" aria-labelledby="stack-title">
+          <li>Java</li>
+          <li>JavaScript</li>
+          <li>NestJS</li>
+          <li>React</li>
+          <li>SvelteKit</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li class="tags-more">etc.</li>
+        </ul>
+        <h3 id="databases-title">Bases de datos</h3>
+        <ul class="tags about-stack" role="list" aria-labelledby="databases-title">
+          <li>MongoDB</li>
+          <li>MariaDB</li>
+          <li>MySQL</li>
+          <li>PostgreSQL</li>
+        </ul>
+        <h3 id="generative-ai-title">Desarrollo con IA generativa</h3>
+        <ul class="tags about-stack" role="list" aria-labelledby="generative-ai-title">
+          <li>Codex</li>
+          <li>Claude Code</li>
+          <li>Antigravity</li>
+          <li>Skills para agentes</li>
+          <li lang="en">Prompt Engineering</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contacto" class="section contact" aria-labelledby="contact-title">
+      <div class="contact-panel">
+        <div>
+          <h2 id="contact-title">Contacto<span class="accent">.</span></h2>
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:contact@bisasmendi.dev">contact@bisasmendi.dev</a>
+            <a class="button button-secondary" href="https://git.bisasmendi.dev">GitHub · @Mapacheee</a>
+          </div>
+        </div>
+        <span class="contact-icon" aria-hidden="true">&gt;_</span>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <span>bisasmendi<span class="accent">.dev</span></span>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+</body>
+</html>
