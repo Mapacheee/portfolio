@@ -25,9 +25,13 @@
   <a class="skip-link" href="#content">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="bisasmendi.dev · Home">
+      <a class="brand" href="#top" aria-label="bisasmendi.dev · Benjamín Isasmendi.dev · Home">
         <span class="brand-icon" aria-hidden="true">&gt;_</span>
-        <span>bisasmendi<span class="accent">.dev</span></span>
+        <span class="brand-wordmark" aria-hidden="true">
+          <span class="brand-initial">b</span>
+          <span class="brand-extension"><span>enjamín&nbsp;</span></span>
+          <span class="brand-surname">isasmendi</span><span class="accent">.dev</span>
+        </span>
       </a>
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-list">
@@ -75,6 +79,26 @@
       </div>
 
       <div class="project-grid">
+        <article class="project-card entrevalles-card" aria-labelledby="project-entrevalles">
+          <div class="project-visual entrevalles-visual">
+            <img src="assets/entrevalles-logo.png" alt="" width="370" height="151" loading="lazy" decoding="async">
+          </div>
+          <div class="project-content">
+            <p class="project-kind">Career guidance</p>
+            <h3 id="project-entrevalles">EntreValles</h3>
+            <p class="project-description">I built an interactive platform for Colegio Entre Valles. Students can explore their interests, compare education options, and make a plan for life after high school.</p>
+            <ul class="tags" aria-label="Technologies and scope">
+              <li>React</li>
+              <li>TypeScript</li>
+              <li>Vite</li>
+            </ul>
+            <ul class="project-links">
+              <li><a class="project-link project-link-primary" aria-label="Visit website · EntreValles" href="https://entre-valles.vercel.app">Visit website</a></li>
+              <li><a class="project-link" aria-label="View code · EntreValles" href="https://github.com/Mapacheee/EntreValles">View code</a></li>
+            </ul>
+          </div>
+        </article>
+
         <article class="project-card" aria-labelledby="project-tecnac">
           <div class="project-visual tecnac-visual" aria-hidden="true">
             <div class="tecnac-sheet">
@@ -167,6 +191,7 @@
         <div class="case-intro">
           <p class="project-kind">Case study · ExtendedHorizons&nbsp;v4</p>
           <h3 id="case-title">Making more terrain visible</h3>
+          <p><strong class="case-highlight">≈60% lower server CPU usage</strong> in a benchmark with 50 simulated clients.</p>
           <p>I wanted to extend view distance beyond the chunks Paper would normally load. I streamed compressed snapshots of pregenerated terrain and consolidated Netty flushes to reduce transport overhead.</p>
           <p>In the benchmark, the plugin increased terrain coverage and shortened server ticks at the cost of sending more data over the network.</p>
           <a class="project-link" href="https://github.com/Mapacheee/ExtendedHorizons/blob/v4/docs/performance.md">View full benchmark</a>
@@ -178,12 +203,13 @@
               <tr><th scope="col">Metric</th><th scope="col">Paper only</th><th scope="col">With EH v4</th></tr>
             </thead>
             <tbody>
+              <tr><th scope="row">Mean server CPU (%)</th><td>30.8–31.5</td><td>11.7–13.4</td></tr>
               <tr><th scope="row">Final coverage (%)</th><td>94.36–95.25</td><td>99.72–99.73</td></tr>
               <tr><th scope="row">Tick p95 (ms)</th><td>61.9–83.6</td><td>15.8–22.0</td></tr>
               <tr><th scope="row">Traffic (MiB)</th><td>600–639</td><td>1,166–1,169</td></tr>
             </tbody>
           </table>
-          <p id="case-method">Two runs per configuration on Paper 26.3, with 35 s of flight over the same pregenerated world. The comparison used 32 native chunks versus 4 native chunks extended to 32 by ExtendedHorizons with flush consolidation. The server and clients ran on the same machine.</p>
+          <p id="case-method">Two runs per configuration on Paper 26.3, with 35 s of flight over the same pregenerated world. The comparison used 32 native chunks versus 4 native chunks extended to 32 by ExtendedHorizons with flush consolidation. The server and clients ran on the same machine. CPU usage measures the server process’s share of the machine’s total CPU capacity.</p>
         </div>
       </article>
     </section>
@@ -223,6 +249,22 @@
       </div>
     </section>
 
+    <section id="mentoring" class="section community" aria-labelledby="community-title">
+      <h2 id="community-title">Mentoring and community<span class="accent">.</span></h2>
+      <ul class="community-list" role="list">
+        <li>
+          <h3><a href="https://ingenieria.uv.cl/cierre-bootcamp-de-verano-2026-de-technovation-girls-en-la-facultad-de-ingenieria/">Technovation Girls UV</a></h3>
+          <p class="community-role">Mentor · <time datetime="2026-01">January 2026</time></p>
+          <p>I supported participants as they developed technology solutions at the summer bootcamp hosted by the Universidad de Valparaíso Faculty of Engineering.</p>
+        </li>
+        <li>
+          <h3><a href="https://fablab.uv.cl/cr2">CR2 · <span lang="es">Desafío Territorio</span></a></h3>
+          <p class="community-role">Mentor · 2026</p>
+          <p>I provided technical support to teams in the school robotics program organized by FabLab UV.</p>
+        </li>
+      </ul>
+    </section>
+
     <section id="contact" class="section contact" aria-labelledby="contact-title">
       <div class="contact-panel">
         <div>
@@ -238,10 +280,14 @@
   </main>
 
   <footer class="site-footer">
-    <div class="shell footer-inner">
-      <span>bisasmendi<span class="accent">.dev</span></span>
-      <a href="#top">Back to top</a>
-    </div>
+    <a class="shell footer-inner" href="#top" aria-label="bisasmendi.dev · Benjamín Isasmendi.dev · Back to top">
+      <span class="brand-wordmark" aria-hidden="true">
+        <span class="brand-initial">b</span>
+        <span class="brand-extension"><span>enjamín&nbsp;</span></span>
+        <span class="brand-surname">isasmendi</span><span class="accent">.dev</span>
+      </span>
+      <span class="footer-return">Back to top</span>
+    </a>
   </footer>
 </body>
 </html>
