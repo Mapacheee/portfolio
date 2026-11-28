@@ -19,6 +19,7 @@
   <link rel="alternate" hreflang="x-default" href="https://bisasmendi.dev/">
   <link rel="icon" href="assets/icon.png" type="image/png">
   <script src="language-motion.js"></script>
+  <script src="synapse-dialog.js" defer></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="inicio">
@@ -133,10 +134,13 @@
               <li>React</li>
               <li>Three.js</li>
               <li>NestJS</li>
+              <li>Redis</li>
+              <li>WebSockets</li>
             </ul>
             <ul class="project-links">
               <li><a class="project-link project-link-primary" href="https://synapse.bisasmendi.dev/" aria-label="Probar simulador · Synapse Racing">Probar simulador</a></li>
               <li><a class="project-link" href="https://github.com/synapse-racing" aria-label="Ver código · Synapse Racing">Ver código</a></li>
+              <li><button class="project-link project-link-quiet" type="button" commandfor="synapse-architecture" command="show-modal" aria-haspopup="dialog">Arquitectura<span aria-hidden="true">→</span></button></li>
             </ul>
           </div>
         </article>
@@ -278,6 +282,30 @@
       </div>
     </section>
   </main>
+
+  <dialog id="synapse-architecture" class="synapse-dialog" closedby="any" aria-labelledby="synapse-architecture-title">
+    <div class="synapse-dialog-header">
+      <h2 id="synapse-architecture-title">Arquitectura de Synapse Racing</h2>
+      <form method="dialog">
+        <button class="synapse-dialog-close" type="submit" aria-label="Cerrar" autofocus><span aria-hidden="true">×</span></button>
+      </form>
+    </div>
+    <p>El backend distribuido separa las cuentas, el garaje y el historial de entrenamiento de la simulación de carreras en tiempo real.</p>
+    <dl class="synapse-flow">
+      <div>
+        <dt>REST</dt>
+        <dd>Frontend → Core&nbsp;API</dd>
+      </div>
+      <div>
+        <dt>WebSockets · Socket.IO</dt>
+        <dd>Frontend ↔ Multiplayer</dd>
+      </div>
+      <div>
+        <dt>Eventos de sesión · Redis Pub/Sub</dt>
+        <dd>Core&nbsp;API → Redis → Multiplayer</dd>
+      </div>
+    </dl>
+  </dialog>
 
   <footer class="site-footer">
     <a class="shell footer-inner" href="#inicio" aria-label="bisasmendi.dev · Benjamín Isasmendi.dev · Volver arriba">

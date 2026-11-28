@@ -461,6 +461,89 @@ h2 {
   filter: drop-shadow(0 .35rem .8rem #080f09aa);
 }
 
+.synapse-dialog {
+  inline-size: min(calc(100% - 1.5rem), 36rem);
+  max-inline-size: none;
+  max-block-size: calc(100% - 1.5rem);
+  padding: clamp(1rem, 3vw, 1.65rem);
+  border: 1px solid var(--interactive-border);
+  border-radius: .75rem;
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: 0 1.25rem 4rem rgb(5 8 16 / .5);
+}
+
+.synapse-dialog:modal { overscroll-behavior: contain; }
+
+.synapse-dialog::backdrop {
+  overflow: hidden;
+  overscroll-behavior: contain;
+  background: rgb(5 8 16 / .76);
+}
+
+.synapse-dialog-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: .75rem;
+  margin-block-end: .75rem;
+}
+
+.synapse-dialog h2 {
+  font-size: clamp(1.45rem, 4vw, 2rem);
+  letter-spacing: -.04em;
+}
+
+.synapse-dialog-close {
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: .4rem;
+  background: var(--background);
+  color: var(--text);
+  cursor: pointer;
+  font: 1.4rem/1 Arial, sans-serif;
+}
+
+.synapse-dialog-close:is(:hover, :focus-visible) { border-color: var(--accent); }
+
+.synapse-dialog-close:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+.synapse-dialog p { color: var(--muted); line-height: 1.6; }
+
+.synapse-flow {
+  margin: 1rem 0 0;
+  border: 1px solid var(--border);
+  border-radius: .45rem;
+  background: var(--background);
+}
+
+.synapse-flow > div {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: .2rem .75rem;
+  padding: .7rem .8rem;
+}
+
+.synapse-flow > div + div { border-block-start: 1px solid var(--border); }
+.synapse-flow dt { color: var(--muted); font-size: .8rem; }
+.synapse-flow dd { margin: 0; font: .83rem/1.5 var(--mono); }
+
+.synapse-dialog[open] { animation: synapse-dialog-enter 200ms var(--ease-out) both; }
+
+@keyframes synapse-dialog-enter {
+  from { opacity: 0; transform: translateY(var(--synapse-dialog-shift, 0)); }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .synapse-dialog { --synapse-dialog-shift: .5rem; }
+}
+
 .vibekeep-visual {
   background:
     radial-gradient(circle, #80baaf55 1px, transparent 1.2px) center / 1rem 1rem,
@@ -602,6 +685,17 @@ h2 {
 
 .project-link-primary { color: var(--accent); }
 .project-link:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--surface-raised); }
+
+.project-link-quiet {
+  gap: .4rem;
+  border-color: transparent;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.project-link-quiet:is(:hover, :focus-visible) { border-color: transparent; color: var(--text); }
 
 .case-study {
   display: grid;
