@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Portfolio of Benjamín Isasmendi, a Computer Engineering student building web applications and developer tools powered by generative AI.">
-  <meta name="theme-color" content="#101629">
+  <meta name="theme-color" content="#101513">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Benjamín Isasmendi · Developer Portfolio">
   <meta property="og:description" content="Portfolio of Benjamín Isasmendi, a Computer Engineering student building web applications and developer tools powered by generative AI.">
   <meta property="og:url" content="https://bisasmendi.dev/en">
-  <meta property="og:image" content="https://bisasmendi.dev/assets/terminal-1200.jpg">
-  <meta property="og:image:alt" content="Orange retro computer against a dark blue background">
+  <meta property="og:image" content="https://bisasmendi.dev/assets/cv/benjamin.png">
+  <meta property="og:image:alt" content="Benjamín Isasmendi">
   <meta property="og:locale" content="en_US">
   <title>Benjamín Isasmendi · Developer Portfolio</title>
   <link rel="canonical" href="https://bisasmendi.dev/en">
@@ -20,10 +20,18 @@
   <link rel="icon" href="assets/icon.png" type="image/png">
   <script src="language-motion.js"></script>
   <script src="synapse-dialog.js" defer></script>
+  <script src="certificates.js" defer></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body id="top">
   <a class="skip-link" href="#content">Skip to content</a>
+  <svg hidden aria-hidden="true" width="0" height="0">
+    <symbol id="i-certificate" viewBox="0 0 24 24"><path d="M12 15a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" /><path d="M13 17.5v4.5l2 -1.5l2 1.5v-4.5" /><path d="M10 19h-5a2 2 0 0 1 -2 -2v-10c0 -1.1 .9 -2 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -1 1.73" /><path d="M6 9l12 0" /><path d="M6 12l3 0" /><path d="M6 15l2 0" /></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></symbol>
+    <symbol id="i-brand-github" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4 -4.3 -2.5 -6 -3m12 5v-3.5c0 -1 .1 -1.4 -.5 -2c2.8 -.3 5.5 -1.4 5.5 -6a4.6 4.6 0 0 0 -1.3 -3.2a4.2 4.2 0 0 0 -.1 -3.2s-1.1 -.3 -3.5 1.3a12.3 12.3 0 0 0 -6.2 0c-2.4 -1.6 -3.5 -1.3 -3.5 -1.3a4.2 4.2 0 0 0 -.1 3.2a4.6 4.6 0 0 0 -1.3 3.2c0 4.6 2.7 5.7 5.5 6c-.6 .6 -.6 1.2 -.5 2v3.5" /></symbol>
+    <symbol id="i-brand-linkedin" viewBox="0 0 24 24"><path d="M8 11v5" /><path d="M8 8v.01" /><path d="M12 16v-5" /><path d="M16 16v-3a2 2 0 1 0 -4 0" /><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" /></symbol>
+  </svg>
   <header class="site-header">
     <div class="shell header-inner">
       <a class="brand" href="#top" aria-label="bisasmendi.dev · Benjamín Isasmendi.dev · Home">
@@ -37,6 +45,7 @@
       <nav class="main-nav" aria-label="Main navigation">
         <ul class="nav-list">
           <li><a href="#projects" data-language-morph>Projects</a></li>
+          <li><a href="#awards" data-language-morph>Awards</a></li>
           <li><a href="#about" data-language-morph>About me</a></li>
           <li><a class="nav-contact" href="#contact" data-language-morph>Contact</a></li>
         </ul>
@@ -51,7 +60,7 @@
   <main id="content" class="shell" tabindex="-1">
     <section class="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span aria-hidden="true">//</span> <span data-language-morph>Computer engineering</span></p>
+        <p class="eyebrow"><span aria-hidden="true">//</span> <span data-language-morph>Software developer</span></p>
         <h1 id="hero-title">
           <span class="hero-greeting" data-language-morph>Hi, I’m</span>
           <span class="hero-name">
@@ -59,18 +68,20 @@
             Benjamín<br>Isasmendi<span class="accent">.</span>
           </span>
         </h1>
-        <p class="hero-description" data-language-morph>I build web applications and developer tools powered by generative AI.</p>
+        <p class="hero-description" data-language-morph>I study Computer Engineering at Universidad de Valparaíso. I build web applications and open-source tools with generative AI.</p>
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects"><span data-language-morph>View projects</span></a>
-          <a class="button button-secondary" href="https://git.bisasmendi.dev">GitHub</a>
+          <a class="button button-primary cv-download" href="output/pdf/Benjamin-Isasmendi-codigo-en.pdf" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-download"/></svg><span data-language-morph>Download résumé</span></a>
+          <a class="button button-secondary" href="#projects"><span data-language-morph>View projects</span></a>
+        </div>
+        <div class="profile-links">
+          <a href="https://git.bisasmendi.dev"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-brand-github"/></svg>GitHub</a>
+          <a href="https://linkedin.bisasmendi.dev"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-brand-linkedin"/></svg>LinkedIn</a>
         </div>
       </div>
 
       <div class="hero-art">
-        <img src="assets/terminal-1200.jpg"
-          srcset="assets/terminal-720.jpg 720w, assets/terminal-1200.jpg 1200w"
-          sizes="(max-width: 760px) calc(100vw - 2rem), (max-width: 1240px) 46vw, 555px"
-          alt="" width="1200" height="900" fetchpriority="high">
+        <img src="assets/cv/benjamin.png" alt="Benjamín Isasmendi" width="591" height="1280" fetchpriority="high">
+        <span class="location"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-map-pin"/></svg>Valparaíso, Chile</span>
       </div>
     </section>
 
@@ -218,11 +229,42 @@
       </article>
     </section>
 
+    <section id="awards" class="section community" aria-labelledby="awards-title">
+      <h2 id="awards-title">Awards and challenges<span class="accent">.</span></h2>
+      <ul class="community-list" role="list">
+        <li>
+          <h3>GoodStock · Hackathon del Comercio</h3>
+          <p class="community-role">Finalist · December 2026</p>
+          <p>Our team was one of five finalists out of 33 entries. At AWS in Santiago, we presented a solution for detecting empty supermarket shelves.</p>
+          <div class="certificate-actions">
+            <a class="certificate-link" href="assets/certificates/goodstock.png" data-title="GoodStock · 2026 finalist" aria-label="View certificate · GoodStock · 2026 finalist"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>View certificate</a>
+          </div>
+        </li>
+        <li>
+          <h3>HydroScan · Rally Latinoamericano de Innovación</h3>
+          <p class="community-role">Second place · October 2025</p>
+          <p>Our team competed in the Innovation category at the Universidad de Valparaíso site.</p>
+          <div class="certificate-actions">
+            <a class="certificate-link" href="assets/certificates/hydroscan.png" data-title="HydroScan · Second place at UV" aria-label="Second place certificate · HydroScan · Second place at UV"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>Second place certificate</a>
+            <a class="certificate-link" href="assets/certificates/rally.png" data-title="Latin American Rally · Participation 2025" aria-label="Participation certificate · Latin American Rally · Participation 2025"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>Participation certificate</a>
+          </div>
+        </li>
+        <li>
+          <h3>NASA International Space Apps Challenge</h3>
+          <p class="community-role">Participant · October 2024</p>
+          <p>I took part in the global hackathon and received the Galactic Problem Solver certificate.</p>
+          <div class="certificate-actions">
+            <a class="certificate-link" href="assets/certificates/nasa.jpeg" data-title="NASA Space Apps · Galactic Problem Solver" aria-label="View certificate · NASA Space Apps · Galactic Problem Solver"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>View certificate</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
     <section id="about" class="section about" aria-labelledby="about-title">
       <h2 id="about-title">About me<span class="accent">.</span></h2>
       <div class="about-content">
         <p>I’m proud to be Chilean. I study <a href="https://admision.uv.cl/carreras/ingenieria-civil-informatica">Computer Engineering (<span lang="es">Ingeniería Civil Informática</span>) at the Universidad de Valparaíso</a>. I started programming during the pandemic by building Java projects for Minecraft. That led me to web development and then to software development more broadly.</p>
-        <p>I keep learning by building open-source projects and tools, and I want to get more involved in the community. I’m currently taking AWS courses to deepen my understanding of cloud architecture.</p>
+        <p>I learn by building open-source tools and working with the community. I’m currently taking AWS courses on cloud architecture. In November 2026, I completed all eight modules of the Academia Hackathon del Comercio and passed the final assessment.</p>
         <p>I use generative AI tools in my development workflow to adapt to projects with different technologies and requirements. I value precision. I define what I want to improve, measure the outcome, and use the data to make responsible decisions.</p>
         <h3 id="stack-title">Core tech stack</h3>
         <ul class="tags about-stack" role="list" aria-labelledby="stack-title">
@@ -260,11 +302,17 @@
           <h3><a href="https://ingenieria.uv.cl/cierre-bootcamp-de-verano-2026-de-technovation-girls-en-la-facultad-de-ingenieria/">Technovation Girls UV</a></h3>
           <p class="community-role">Mentor · <time datetime="2026-01">January 2026</time></p>
           <p>I supported participants as they developed technology solutions at the summer bootcamp hosted by the Universidad de Valparaíso Faculty of Engineering.</p>
+          <div class="certificate-actions">
+            <a class="certificate-link" href="assets/certificates/technovation.png" data-title="Technovation Girls UV · 2026 mentor" aria-label="View certificate · Technovation Girls UV · 2026 mentor"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>View certificate</a>
+          </div>
         </li>
         <li>
           <h3><a href="https://fablab.uv.cl/cr2">CR2 · <span lang="es">Desafío Territorio</span></a></h3>
           <p class="community-role">Mentor · 2026</p>
           <p>I provided technical support to teams in the school robotics program organized by FabLab UV.</p>
+          <div class="certificate-actions">
+            <a class="certificate-link" href="assets/certificates/cr2.png" data-title="CR2 · 2026 mentor" aria-label="View certificate · CR2 · 2026 mentor"><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-certificate"/></svg>View certificate</a>
+          </div>
         </li>
       </ul>
     </section>
@@ -276,12 +324,25 @@
           <div class="contact-actions">
             <a class="button button-primary" href="mailto:contact@bisasmendi.dev">contact@bisasmendi.dev</a>
             <a class="button button-secondary" href="https://git.bisasmendi.dev">GitHub · @Mapacheee</a>
+            <a class="button button-secondary" href="https://linkedin.bisasmendi.dev">LinkedIn</a>
+            <a class="button button-secondary cv-download" href="output/pdf/Benjamin-Isasmendi-codigo-en.pdf" download><svg aria-hidden="true" viewBox="0 0 24 24"><use href="#i-download"/></svg><span data-language-morph>Download résumé</span></a>
           </div>
         </div>
         <span class="contact-icon" aria-hidden="true">&gt;_</span>
       </div>
     </section>
   </main>
+
+  <dialog id="certificate-viewer" closedby="any" aria-labelledby="certificate-title">
+    <header>
+      <h1 id="certificate-title"></h1>
+      <form method="dialog">
+        <button type="submit" autofocus aria-label="Close certificate">×</button>
+      </form>
+    </header>
+    <div class="certificate-preview"></div>
+    <a class="certificate-full" target="_blank" rel="noopener">Open full size <span aria-hidden="true">↗</span></a>
+  </dialog>
 
   <dialog id="synapse-architecture" class="synapse-dialog" closedby="any" aria-labelledby="synapse-architecture-title">
     <div class="synapse-dialog-header">
