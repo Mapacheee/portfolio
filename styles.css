@@ -886,6 +886,47 @@ button.project-link {
 }
 .case-results p { margin-block-start: .8rem; font-size: .875rem; }
 
+.case-telemetry {
+  grid-column: 1 / -1;
+  padding-block-start: 1.5rem;
+  border-block-start: 1px solid var(--border);
+}
+
+.case-telemetry-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .4rem 1rem;
+  margin-block-end: .75rem;
+}
+
+.case-telemetry-header .project-kind { margin-block-end: 0; }
+
+.case-telemetry-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  min-block-size: 2.25rem;
+  color: var(--accent);
+  font: 700 .85rem var(--mono);
+  text-decoration: none;
+  text-underline-offset: .24em;
+}
+
+.case-telemetry-link:is(:hover, :focus-visible) { text-decoration: underline; }
+
+.case-telemetry-frame {
+  display: block;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  background: var(--background);
+}
+
+.case-telemetry-frame:is(:hover, :focus-visible) { border-color: var(--interactive-border); }
+.case-telemetry-frame img { inline-size: 100%; block-size: auto; }
+
 .about, .community {
   display: grid;
   grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
