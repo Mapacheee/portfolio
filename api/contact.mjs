@@ -9,6 +9,19 @@ function json(data, status = 200) {
   });
 }
 
+function cleanEnv(value) {
+  if (typeof value !== "string") return "";
+  let cleaned = value.replace(/[\r\n]+/g, "").trim();
+  if (
+    cleaned.length >= 2 &&
+    ((cleaned.startsWith('"') && cleaned.endsWith('"')) ||
+      (cleaned.startsWith("'") && cleaned.endsWith("'")))
+  ) {
+    cleaned = cleaned.slice(1, -1).trim();
+  }
+  return cleaned;
+}
+
 function escapeHtml(value) {
   return value
     .replaceAll("&", "&amp;")
@@ -91,11 +104,11 @@ export async function POST(request) {
     return json({ ok: false, code: "invalid_input" }, 400);
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const toEmail = process.env.CONTACT_TO_EMAIL || "contact@bisasmendi.dev";
+  const apiKey = cleanEnv(process.env.RESEND_API_KEY);
+  const toEmail = cleanEnv(process.env.CONTACT_TO_EMAIL) || "contact@bisasmendi.dev";
   const fromEmail =
-    process.env.CONTACT_FROM_EMAIL ||
-    "Portafolio bisasmendi.dev <contact@bisasmendi.dev>";
+    cleanEnv(process.env.CONTACT_FROM_EMAIL) ||
+    "Portafolio <contact@bisasmendi.dev>";
 
   if (!apiKey) {
     console.error("[contact] Missing RESEND_API_KEY");

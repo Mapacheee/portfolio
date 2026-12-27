@@ -1080,7 +1080,37 @@ button.project-link {
   border-color: var(--accent);
 }
 
+.contact-field :is(input, textarea)[aria-invalid="true"] {
+  border-color: #e88484;
+  box-shadow: 0 0 0 3px rgb(232 132 132 / .14);
+}
+
+.contact-field :is(input, textarea)[aria-invalid="true"]:focus-visible {
+  outline-color: #ff9e9e;
+  border-color: #ff9e9e;
+}
+
 .contact-field textarea { min-block-size: 7.25rem; resize: vertical; }
+
+.field-error {
+  display: flex;
+  align-items: center;
+  gap: .38rem;
+  color: #ff9e9e;
+  font-size: .82rem;
+  line-height: 1.4;
+}
+
+.field-error:empty { display: none; }
+
+.field-error::before {
+  content: "";
+  flex: none;
+  inline-size: .36rem;
+  block-size: .36rem;
+  border-radius: 50%;
+  background: currentColor;
+}
 
 .contact-submit {
   display: flex;
@@ -1093,9 +1123,27 @@ button.project-link {
 .contact-submit .button { cursor: pointer; font-family: inherit; }
 .contact-submit .button:disabled { opacity: .65; cursor: progress; }
 
-.contact-status { font-size: .9rem; line-height: 1.45; color: var(--muted); }
-.contact-status[data-state="success"] { color: var(--accent); }
-.contact-status[data-state="error"] { color: #ff9e9e; }
+.contact-status {
+  flex: 1 1 14rem;
+  padding: .6rem .85rem;
+  border: 1px solid var(--border);
+  border-radius: .45rem;
+  font-size: .88rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.contact-status[data-state="success"] {
+  border-color: #a8e6a055;
+  background: #a8e6a014;
+  color: var(--accent);
+}
+
+.contact-status[data-state="error"] {
+  border-color: #e8848466;
+  background: #ff9e9e14;
+  color: #ffb3b3;
+}
 
 .site-footer { border-block-start: 1px solid var(--border); }
 
@@ -1204,7 +1252,16 @@ button.project-link {
   .nav-list a, .footer-return, .language-switch, .project-card,
   .button, .project-link, .contact-field :is(input, textarea) {
     transition: color 150ms var(--ease-out), border-color 150ms var(--ease-out),
-      background-color 150ms var(--ease-out), transform 150ms var(--ease-out);
+      background-color 150ms var(--ease-out), box-shadow 150ms var(--ease-out),
+      transform 150ms var(--ease-out);
+  }
+
+  .field-error:not(:empty), .contact-status:not([hidden]) {
+    animation: contact-feedback-enter 180ms var(--ease-out) both;
+  }
+
+  @keyframes contact-feedback-enter {
+    from { opacity: 0; transform: translateY(-.2rem); }
   }
 
   .button:active, .project-link:active, .language-switch:active { transform: translateY(1px); }
