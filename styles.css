@@ -895,13 +895,26 @@ button.project-link {
 .case-telemetry-header {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
+  align-items: flex-end;
   justify-content: space-between;
-  gap: .4rem 1rem;
-  margin-block-end: .75rem;
+  gap: .6rem 1.25rem;
+  margin-block-end: .95rem;
 }
 
-.case-telemetry-header .project-kind { margin-block-end: 0; }
+.case-telemetry-copy { min-inline-size: 0; }
+.case-telemetry-copy h4 {
+  margin: .35rem 0 .3rem;
+  font-size: clamp(1.15rem, 2.1vw, 1.45rem);
+  line-height: 1.2;
+  letter-spacing: -.03em;
+}
+
+.case-telemetry-note {
+  max-inline-size: 62ch;
+  color: var(--muted);
+  font-size: .92rem;
+  line-height: 1.55;
+}
 
 .case-telemetry-link {
   display: inline-flex;
