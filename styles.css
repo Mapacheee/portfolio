@@ -397,22 +397,6 @@ h2 {
 
 .entrevalles-visual img { inline-size: min(72%, 19rem); }
 
-@media (width > 47.5rem) {
-  .entrevalles-card {
-    display: grid;
-    grid-column: 1 / -1;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-
-  .entrevalles-visual {
-    aspect-ratio: auto;
-    border-block-end: 0;
-    border-inline-end: 1px solid var(--border);
-    border-start-end-radius: 0;
-    border-end-start-radius: inherit;
-  }
-}
-
 .tecnac-visual {
   background:
     linear-gradient(137deg, #66a4fd16 42%, #b8daff25 42% 43%, transparent 43%),
@@ -449,6 +433,110 @@ h2 {
     linear-gradient(#5978ad, #5978ad) center 78% / 53% 5% no-repeat,
     linear-gradient(#c5d6ef, #dfe9fa) center 32% / 72% 49% no-repeat,
     #f7faff;
+}
+
+.golf-visual {
+  background:
+    linear-gradient(135deg, #a8e6a010 38%, #a8e6a01c 38% 39%, transparent 39%),
+    radial-gradient(ellipse at 48% 58%, #21523b, #0f1f18 82%);
+}
+
+.golf-preview {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) 12% minmax(0, .9fr);
+  align-items: center;
+  inline-size: min(78%, 27rem);
+}
+
+.golf-chat {
+  display: grid;
+  gap: .42rem;
+  min-inline-size: 0;
+}
+
+.golf-bubble {
+  display: grid;
+  gap: .32rem;
+  padding: 9% 11%;
+  border: 1px solid #4e8c6d;
+  border-radius: .5rem;
+  background: #132c22;
+  box-shadow: .22rem .3rem 0 #0a181280;
+}
+
+.golf-bubble-out {
+  justify-self: end;
+  inline-size: 86%;
+  border-color: #8ad497;
+  background: #1c4430;
+}
+
+.golf-bubble i {
+  display: block;
+  block-size: 2.5px;
+  border-radius: 999px;
+  background: #7ab89a;
+}
+
+.golf-bubble i:first-child { inline-size: 88%; }
+.golf-bubble i:last-child { inline-size: 56%; opacity: .75; }
+.golf-bubble-out i { background: #b9f0b4; }
+
+.golf-link {
+  position: relative;
+  border-block-start: 1px dashed #8ad497;
+}
+
+.golf-link::after {
+  position: absolute;
+  inset: -.22rem auto auto calc(50% - .22rem);
+  inline-size: .44rem;
+  block-size: .44rem;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 .65rem var(--accent);
+  content: "";
+}
+
+.golf-slot {
+  display: grid;
+  gap: .45rem;
+  min-inline-size: 0;
+  padding: 12% 13%;
+  border: 1px solid #79ba8c;
+  border-radius: .5rem;
+  background: #142c22;
+  box-shadow: .28rem .38rem 0 #0a18128c;
+}
+
+.golf-slot-bar {
+  block-size: .32rem;
+  inline-size: 54%;
+  border-radius: 999px;
+  background: var(--accent);
+}
+
+.golf-slot-rows {
+  display: grid;
+  gap: .3rem;
+}
+
+.golf-slot-rows span {
+  display: block;
+  block-size: 2.5px;
+  border-radius: 999px;
+  background: #6b9e84;
+}
+
+.golf-slot-rows span:last-child { inline-size: 68%; }
+
+.golf-slot-badge {
+  justify-self: start;
+  inline-size: 46%;
+  block-size: .45rem;
+  border: 1px solid #8ad497;
+  border-radius: 999px;
+  background: #a8e6a033;
 }
 
 .synapse-visual {
@@ -720,6 +808,13 @@ h2 {
 
 .project-link-primary { color: var(--accent); }
 .project-link:is(:hover, :focus-visible) { border-color: var(--accent); background: var(--surface-raised); }
+
+button.project-link {
+  gap: .4rem;
+  background: transparent;
+  cursor: pointer;
+  font-family: inherit;
+}
 
 .project-link-quiet {
   gap: .4rem;

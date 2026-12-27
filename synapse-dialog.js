@@ -1,11 +1,12 @@
 if (!("commandForElement" in HTMLButtonElement.prototype)) {
-  const dialog = document.getElementById("synapse-architecture");
-  const trigger = document.querySelector('[commandfor="synapse-architecture"]');
+  for (const trigger of document.querySelectorAll('button[commandfor][command="show-modal"]')) {
+    const dialog = document.getElementById(trigger.getAttribute("commandfor"));
 
-  if (dialog?.showModal && trigger) {
-    trigger.addEventListener("click", () => {
-      trigger.focus({ preventScroll: true });
-      dialog.showModal();
-    });
+    if (dialog?.showModal) {
+      trigger.addEventListener("click", () => {
+        trigger.focus({ preventScroll: true });
+        dialog.showModal();
+      });
+    }
   }
 }

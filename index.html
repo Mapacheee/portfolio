@@ -132,6 +132,38 @@
           </div>
         </article>
 
+        <article class="project-card" aria-labelledby="project-golf">
+          <div class="project-visual golf-visual" aria-hidden="true">
+            <div class="golf-preview">
+              <div class="golf-chat">
+                <div class="golf-bubble"><i></i><i></i></div>
+                <div class="golf-bubble golf-bubble-out"><i></i><i></i></div>
+              </div>
+              <div class="golf-link"></div>
+              <div class="golf-slot">
+                <span class="golf-slot-bar"></span>
+                <div class="golf-slot-rows"><span></span><span></span></div>
+                <span class="golf-slot-badge"></span>
+              </div>
+            </div>
+          </div>
+          <div class="project-content">
+            <p class="project-kind">Trabajo para cliente</p>
+            <h3 id="project-golf">Asistente de Golf</h3>
+            <p class="project-description">Desarrollé un bot de WhatsApp y un panel web móvil (PWA) para agendar clases de golf. Valida horarios y tarifas mediante reglas con respaldo de IA, y permite aprobar reservas y enviar avisos desde el celular.</p>
+            <ul class="tags" aria-label="Tecnologías y ámbito">
+              <li>SvelteKit</li>
+              <li>TypeScript</li>
+              <li>WhatsApp API</li>
+              <li>Turso</li>
+              <li>Gemini</li>
+            </ul>
+            <ul class="project-links">
+              <li><button class="project-link project-link-primary" type="button" commandfor="golf-architecture" command="show-modal" aria-haspopup="dialog" aria-label="Arquitectura · Asistente de Golf">Arquitectura<span aria-hidden="true">→</span></button></li>
+            </ul>
+          </div>
+        </article>
+
         <article class="project-card" aria-labelledby="project-synapse">
           <div class="project-visual synapse-visual" aria-hidden="true">
             <div class="race-track"><span></span><span></span></div>
@@ -264,7 +296,7 @@
       <h2 id="about-title">Sobre mí<span class="accent">.</span></h2>
       <div class="about-content">
         <p>Soy chileno y me enorgullece serlo. Estudio <a href="https://admision.uv.cl/carreras/ingenieria-civil-informatica">Ingeniería Civil Informática en la Universidad de Valparaíso</a>. Empecé a programar durante la pandemia, creando proyectos en Java para Minecraft. De ahí pasé al desarrollo web y luego amplié mi formación al desarrollo de software en general.</p>
-        <p>Aprendo creando herramientas de código abierto y colaborando con la comunidad. Actualmente tomo cursos de AWS sobre arquitectura en la nube. En noviembre de 2026 completé los ocho módulos de la Academia Hackathon del Comercio y aprobé su evaluación final.</p>
+        <p>Aprendo creando herramientas de código abierto y colaborando con la comunidad. Sigo formándome continuamente con cursos para mantenerme al día y profundizar en nuevas tecnologías.</p>
         <p>Integro herramientas de IA generativa en mi flujo de desarrollo para adaptarme a proyectos con tecnologías y requisitos distintos. Valoro la precisión. Defino qué quiero mejorar, mido el resultado y uso esos datos para tomar decisiones responsables.</p>
         <h3 id="stack-title">Stack principal</h3>
         <ul class="tags about-stack" role="list" aria-labelledby="stack-title">
@@ -364,6 +396,34 @@
       <div>
         <dt>Eventos de sesión · Redis Pub/Sub</dt>
         <dd>Core&nbsp;API → Redis → Multiplayer</dd>
+      </div>
+    </dl>
+  </dialog>
+
+  <dialog id="golf-architecture" class="synapse-dialog" closedby="any" aria-labelledby="golf-architecture-title">
+    <div class="synapse-dialog-header">
+      <h2 id="golf-architecture-title">Arquitectura de Asistente de Golf</h2>
+      <form method="dialog">
+        <button class="synapse-dialog-close" type="submit" aria-label="Cerrar" autofocus><span aria-hidden="true">×</span></button>
+      </form>
+    </div>
+    <p>Combina un motor determinista de reglas con respaldo opcional de IA y aprobación manual desde el celular, manteniendo los envíos automáticos dentro de la ventana gratuita de 24&nbsp;h de Meta.</p>
+    <dl class="synapse-flow">
+      <div>
+        <dt>WhatsApp Cloud API</dt>
+        <dd>Webhook SvelteKit · firma HMAC y cola idempotente</dd>
+      </div>
+      <div>
+        <dt>Comprensión y reglas</dt>
+        <dd>Motor de reglas → respaldo opcional con Gemini Flash</dd>
+      </div>
+      <div>
+        <dt>Persistencia y panel</dt>
+        <dd>PWA móvil ↔ Turso (SQLite) · sesiones HttpOnly</dd>
+      </div>
+      <div>
+        <dt>Automatización</dt>
+        <dd>Cron cada 15&nbsp;min → resumen 20:00, avisos y Calendar</dd>
       </div>
     </dl>
   </dialog>
